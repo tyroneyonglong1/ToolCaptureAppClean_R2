@@ -1,0 +1,381 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\views\\tooltests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:views\\tooltests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\views\\tooltests\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:views\\tooltests\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\views\\tooltests\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:views\\tooltests\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\views\\tooltests\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:views\\tooltests\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\views\\tooltests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:views\\tooltests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\migrations\\20251107030723_addcustomertotooltest.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:migrations\\20251107030723_addcustomertotooltest.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\migrations\\20251107014047_init.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:migrations\\20251107014047_init.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\models\\brandresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:models\\brandresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\migrations\\20251107014047_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:migrations\\20251107014047_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\migrations\\20251107030723_addcustomertotooltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:migrations\\20251107030723_addcustomertotooltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\controllers\\tooltestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:controllers\\tooltestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\models\\tooltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:models\\tooltest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1873294388:0:{bf84ea66-d821-4dba-b1b1-2777d8574775}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T09:28:30.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:28:28.854Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\ToolTests\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\ToolTests\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\ToolTests\\Index.cshtml",
+              "RelativeToolTip": "Views\\ToolTests\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T09:28:22.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\ToolTests\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\ToolTests\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\ToolTests\\Edit.cshtml",
+              "RelativeToolTip": "Views\\ToolTests\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T09:28:11.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DockerFile",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\DockerFile",
+              "RelativeDocumentMoniker": "DockerFile",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\DockerFile",
+              "RelativeToolTip": "DockerFile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-18T09:28:06.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\ToolTests\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\ToolTests\\Details.cshtml",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\ToolTests\\Details.cshtml",
+              "RelativeToolTip": "Views\\ToolTests\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T09:27:58.653Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\ToolTests\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\ToolTests\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\ToolTests\\Delete.cshtml",
+              "RelativeToolTip": "Views\\ToolTests\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T09:27:48.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\ToolTests\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\ToolTests\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\ToolTests\\Create.cshtml",
+              "RelativeToolTip": "Views\\ToolTests\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T09:27:34.501Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20251107030723_AddCustomerToToolTest.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Migrations\\20251107030723_AddCustomerToToolTest.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251107030723_AddCustomerToToolTest.Designer.cs",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Migrations\\20251107030723_AddCustomerToToolTest.Designer.cs",
+              "RelativeToolTip": "Migrations\\20251107030723_AddCustomerToToolTest.Designer.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAgwG4AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:26:53.81Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20251107014047_Init.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Migrations\\20251107014047_Init.Designer.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251107014047_Init.Designer.cs",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Migrations\\20251107014047_Init.Designer.cs",
+              "RelativeToolTip": "Migrations\\20251107014047_Init.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:26:37.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "20251107014047_Init.cs",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Migrations\\20251107014047_Init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251107014047_Init.cs",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Migrations\\20251107014047_Init.cs",
+              "RelativeToolTip": "Migrations\\20251107014047_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:16:26.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:14:50.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BrandResult.cs",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Models\\BrandResult.cs",
+              "RelativeDocumentMoniker": "Models\\BrandResult.cs",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Models\\BrandResult.cs",
+              "RelativeToolTip": "Models\\BrandResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:14:45.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Models\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:14:35.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:16:40.506Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20251107030723_AddCustomerToToolTest.cs",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Migrations\\20251107030723_AddCustomerToToolTest.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251107030723_AddCustomerToToolTest.cs",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Migrations\\20251107030723_AddCustomerToToolTest.cs",
+              "RelativeToolTip": "Migrations\\20251107030723_AddCustomerToToolTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:16:34.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ToolTestsController.cs",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Controllers\\ToolTestsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ToolTestsController.cs",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Controllers\\ToolTestsController.cs",
+              "RelativeToolTip": "Controllers\\ToolTestsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:16:06.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:15:59.05Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ToolTest.cs",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Models\\ToolTest.cs",
+              "RelativeDocumentMoniker": "Models\\ToolTest.cs",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Models\\ToolTest.cs",
+              "RelativeToolTip": "Models\\ToolTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T09:15:05.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T09:17:13.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T09:17:01.843Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
