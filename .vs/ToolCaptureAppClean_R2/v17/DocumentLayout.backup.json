@@ -3,12 +3,12 @@
   "WorkspaceRootPath": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|solutionrelative:views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EB8E710B-566E-44F3-985F-96736EF8E0A3}|ToolCaptureAppClean_R2.csproj|c:\\users\\ylchoo.hpmtind\\source\\repos\\toolcaptureappclean_r2\\views\\tooltests\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
@@ -94,7 +94,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -102,7 +102,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "Views\\_ViewImports.cshtml",
@@ -115,7 +115,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -136,8 +136,7 @@
               "RelativeToolTip": "Views\\ToolTests\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T09:28:22.355Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:28:22.355Z"
             },
             {
               "$type": "Document",
@@ -149,21 +148,19 @@
               "RelativeToolTip": "Views\\ToolTests\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T09:28:11.157Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:28:11.157Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "DockerFile",
-              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\DockerFile",
-              "RelativeDocumentMoniker": "DockerFile",
-              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\DockerFile",
-              "RelativeToolTip": "DockerFile",
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "C:\\Users\\ylchoo.HPMTIND\\source\\repos\\ToolCaptureAppClean_R2\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2025-11-18T09:28:06.296Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:28:06.296Z"
             },
             {
               "$type": "Document",
@@ -175,8 +172,7 @@
               "RelativeToolTip": "Views\\ToolTests\\Details.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T09:27:58.653Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:27:58.653Z"
             },
             {
               "$type": "Document",
@@ -188,8 +184,7 @@
               "RelativeToolTip": "Views\\ToolTests\\Delete.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T09:27:48.694Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:27:48.694Z"
             },
             {
               "$type": "Document",
@@ -201,8 +196,7 @@
               "RelativeToolTip": "Views\\ToolTests\\Create.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T09:27:34.501Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:27:34.501Z"
             },
             {
               "$type": "Document",
@@ -214,8 +208,7 @@
               "RelativeToolTip": "Migrations\\20251107030723_AddCustomerToToolTest.Designer.cs",
               "ViewState": "AgIAAFEAAAAAAAAAAAAgwG4AAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:26:53.81Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:26:53.81Z"
             },
             {
               "$type": "Document",
@@ -227,8 +220,7 @@
               "RelativeToolTip": "Migrations\\20251107014047_Init.Designer.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:26:37.771Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:26:37.771Z"
             },
             {
               "$type": "Document",
@@ -240,8 +232,7 @@
               "RelativeToolTip": "Migrations\\20251107014047_Init.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:16:26.669Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:16:26.669Z"
             },
             {
               "$type": "Document",
@@ -253,8 +244,7 @@
               "RelativeToolTip": "Models\\ErrorViewModel.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:14:50.383Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:14:50.383Z"
             },
             {
               "$type": "Document",
@@ -266,8 +256,7 @@
               "RelativeToolTip": "Models\\BrandResult.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:14:45.112Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:14:45.112Z"
             },
             {
               "$type": "Document",
@@ -279,8 +268,7 @@
               "RelativeToolTip": "Models\\AppDbContext.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:14:35.179Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:14:35.179Z"
             },
             {
               "$type": "Document",
@@ -292,8 +280,7 @@
               "RelativeToolTip": "Migrations\\AppDbContextModelSnapshot.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:16:40.506Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:16:40.506Z"
             },
             {
               "$type": "Document",
@@ -305,8 +292,7 @@
               "RelativeToolTip": "Migrations\\20251107030723_AddCustomerToToolTest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:16:34.71Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:16:34.71Z"
             },
             {
               "$type": "Document",
@@ -318,8 +304,7 @@
               "RelativeToolTip": "Controllers\\ToolTestsController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:16:06.239Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:16:06.239Z"
             },
             {
               "$type": "Document",
@@ -331,8 +316,7 @@
               "RelativeToolTip": "Controllers\\HomeController.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:15:59.05Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:15:59.05Z"
             },
             {
               "$type": "Document",
@@ -344,8 +328,7 @@
               "RelativeToolTip": "Models\\ToolTest.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T09:15:05.177Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:15:05.177Z"
             },
             {
               "$type": "Document",
@@ -357,8 +340,7 @@
               "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA0AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T09:17:13.472Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:17:13.472Z"
             },
             {
               "$type": "Document",
@@ -370,8 +352,7 @@
               "RelativeToolTip": "Views\\Home\\Index.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T09:17:01.843Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-11-18T09:17:01.843Z"
             }
           ]
         }
